@@ -17,11 +17,11 @@ These are the actual screenshots from the game's Google Play listing.
 
 | Puzzle gameplay | Arrow selection |
 |---|---|
-| ![Puzzle gameplay](https://play-lh.googleusercontent.com/xWFtna9Rc0KnBsWfi823HeEVA-nJJ565baXXvG7lOM1sJ5KPQ6i-uFP8iKTwoBtFyJdMbVmgEbCYpWUYttzL=w526-h296) | ![Arrow selection](https://play-lh.googleusercontent.com/AE3Fsv_5VLXxMrozvEVriU7B1F_Nv1pGeJTI3L1e_jE3K6AgxSMgIXfKHaKaUxqYmqPANqFMxhn5_HH7EbYqRg=w526-h296) |
+| ![Puzzle gameplay](https://play-lh.googleusercontent.com/xWFtna9Rc0KnBsWfi823HeEVA-nJJ565baXXvG7lOM1sJ5KPQ6i-uFP8iKTwoBtFyJdMbVmgEbCYpWUYttzL) | ![Arrow selection](https://play-lh.googleusercontent.com/AE3Fsv_5VLXxMrozvEVriU7B1F_Nv1pGeJTI3L1e_jE3K6AgxSMgIXfKHaKaUxqYmqPANqFMxhn5_HH7EbYqRg) |
 
 | Daily puzzle | World progression |
 |---|---|
-| ![Daily puzzle](https://play-lh.googleusercontent.com/ekEcxNEOBBrprMeGTOVYqVLprzlePh-gVmbrpCE0L0jRZnKnxtz76IR3q1fYTCFn20kC_oTIjqy68xHME6fA=w526-h296) | ![World progression](https://play-lh.googleusercontent.com/Ri79eK2Djzp2qMBt9p_VE3v-6Z7Y0s2w08siM811yr6Pyk-u8Tf9nCxtcGbexbxXYY_OSz0Pg7DxJc1hAm0gKQ=w526-h296) |
+| ![Daily puzzle](https://play-lh.googleusercontent.com/ekEcxNEOBBrprMeGTOVYqVLprzlePh-gVmbrpCE0L0jRZnKnxtz76IR3q1fYTCFn20kC_oTIjqy68xHME6fA) | ![World progression](https://play-lh.googleusercontent.com/Ri79eK2Djzp2qMBt9p_VE3v-6Z7Y0s2w08siM811yr6Pyk-u8Tf9nCxtcGbexbxXYY_OSz0Pg7DxJc1hAm0gKQ) |
 
 ## Game overview
 
