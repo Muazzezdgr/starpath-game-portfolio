@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b1b">
+<meta name="description" content="StarPath is an Android puzzle game featuring 200 levels, 20 worlds, daily puzzles and automated level validation.">
+<title>StarPath — A Puzzle Adventure</title>
+<style>
+:root{color-scheme:dark;--bg:#080b1b;--panel:#10162b;--panel2:#151d38;--ink:#f4f6ff;--muted:#a6b0cf;--line:#263153;--cyan:#71e2ff;--violet:#a99aff;--pink:#f4a6df;--green:#83e8bb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#242451 0,transparent 34%),radial-gradient(ellipse at 0% 32%,#102c48 0,transparent 28%),var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.16em}.brand-mark{width:35px;height:35px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#10162b;font-size:21px}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.hero{padding:90px 0 76px;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-.065em;margin:20px 0}.gradient{background:linear-gradient(100deg,#fff 8%,#a8eaff 45%,#c1aaff 85%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:13px;font-weight:750;font-size:14px;transition:.2s}.btn.primary{background:linear-gradient(110deg,#8beaff,#b9a6ff);color:#0b1024;box-shadow:0 12px 40px #8bdfff25}.btn.secondary{border:1px solid var(--line);background:#ffffff08}.btn:hover{transform:translateY(-2px)}.art{min-height:430px;position:relative;display:grid;place-items:center;isolation:isolate}.orbit{position:absolute;border:1px solid #8ebdff35;border-radius:50%;width:360px;height:360px;transform:rotate(-24deg)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #8ebdff26;border-radius:50%;inset:32px}.orbit:after{inset:72px}.planet{width:230px;height:230px;border-radius:36% 64% 55% 45% / 43% 40% 60% 57%;background:radial-gradient(circle at 30% 25%,#f3f7ff 0,#b8caff 8%,#777de2 28%,#373e8f 62%,#171b49 100%);box-shadow:inset -25px -24px 45px #090d2c,0 0 80px #8a8dff42;transform:rotate(-20deg);position:relative}.planet:before{content:"";position:absolute;width:310px;height:72px;border:12px solid #8be4ffb0;border-left-color:#c5aaff;border-bottom-color:#c5aaff55;border-radius:50%;left:-40px;top:82px;transform:rotate(-18deg);filter:drop-shadow(0 0 14px #8be4ff66)}.star{position:absolute;color:#d8eaff;text-shadow:0 0 16px #8beaff}.s1{top:58px;left:15%}.s2{right:10%;top:105px;font-size:26px}.s3{bottom:65px;left:22%;font-size:24px}.s4{bottom:105px;right:15%}.float-card{position:absolute;padding:13px 17px;border:1px solid #ffffff24;background:#10172ccc;backdrop-filter:blur(12px);border-radius:15px;box-shadow:0 15px 45px #0005;font-size:13px;color:var(--muted)}.float-card strong{display:block;color:white;font-size:20px}.fc1{left:0;top:85px}.fc2{right:0;bottom:72px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:4px 0 88px}.stat{background:linear-gradient(145deg,#151d38dd,#0d1328dd);border:1px solid var(--line);border-radius:18px;padding:21px}.stat strong{font-size:30px;letter-spacing:-.04em;display:block}.stat span{font-size:13px;color:var(--muted)}section{padding:44px 0 72px}.section-head{max-width:650px;margin-bottom:28px}.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.04em;margin:10px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile,.wide{border:1px solid var(--line);background:linear-gradient(145deg,#151d38cc,#0e1429e8);border-radius:20px;padding:23px}.tile .icon{font-size:23px}.tile h3{margin:12px 0 5px;font-size:17px}.tile p,.wide p{color:var(--muted);font-size:14px;margin:0}.tech{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.chip{border:1px solid #344269;background:#111a34;color:#dbe5ff;padding:8px 12px;border-radius:999px;font-size:13px}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wide h3{margin:0 0 10px;font-size:20px}.steps{display:grid;gap:12px;margin-top:18px}.step{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}.num{width:30px;height:30px;border-radius:10px;background:#28365d;color:var(--cyan);display:grid;place-items:center;font-weight:800;font-size:13px}.step strong{display:block}.step span{font-size:13px;color:var(--muted)}.cta{margin:30px 0 80px;padding:34px;border-radius:24px;border:1px solid #6e80c455;background:radial-gradient(ellipse at 100% 0%,#6e65c533,transparent 45%),linear-gradient(120deg,#172340,#10152c)}.cta h2{font-size:30px;margin:0 0 8px}.cta p{color:var(--muted);margin:0 0 20px}.footer{border-top:1px solid #ffffff16;padding:26px 0 38px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:62px}.art{min-height:340px}.planet{width:190px;height:190px}.orbit{width:300px;height:300px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px;font-size:12px}}@media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.nav{height:66px}.navlinks a:nth-child(2){display:none}.hero{padding:48px 0 38px}.hero h1{font-size:54px}.lead{font-size:16px}.art{min-height:300px}.orbit{width:260px;height:260px}.planet{width:165px;height:165px}.planet:before{width:230px;height:55px;left:-32px;top:56px;border-width:9px}.fc1{top:30px}.fc2{bottom:30px}.stats{margin-bottom:50px}.grid,.split{grid-template-columns:1fr}.stat{padding:16px}.stat strong{font-size:25px}section{padding:30px 0 48px}.cta{padding:25px;margin-bottom:52px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#"><span class="brand-mark">✦</span><span>STARPATH</span></a>
+  <nav class="navlinks" aria-label="Main navigation"><a href="#features">Features</a><a href="#technology">Technology</a><a href="#engineering">Engineering</a><a href="https://play.google.com/store/apps/details?id=com.cfu.starpath" target="_blank" rel="noreferrer">Google Play ↗</a></nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Android puzzle game · Project case study</div>
+      <h1><span class="gradient">Find your</span><br>path among<br>the stars.</h1>
+      <p class="lead">StarPath is a puzzle game built with modern JavaScript and web technologies, featuring procedural level generation, automated solvability checks and an Android release workflow.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.cfu.starpath" target="_blank" rel="noreferrer">▶ &nbsp; Play on Google Play</a>
+        <a class="btn secondary" href="https://github.com/Muazzezdgr/starpath-game-portfolio">View project on GitHub ↗</a>
+      </div>
+    </div>
+    <div class="art" aria-label="Decorative space illustration">
+      <span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span><span class="star s4">·</span>
+      <div class="orbit"></div><div class="planet"></div>
+      <div class="float-card fc1"><strong>200</strong>puzzle levels</div>
+      <div class="float-card fc2"><strong>20</strong>worlds to explore</div>
+    </div>
+  </section>
+  <div class="stats">
+    <div class="stat"><strong>200</strong><span>Levels</span></div>
+    <div class="stat"><strong>20</strong><span>Worlds</span></div>
+    <div class="stat"><strong>2</strong><span>Languages · TR / EN</span></div>
+    <div class="stat"><strong>365</strong><span>Daily puzzle days covered by tests</span></div>
+  </div>
+  <section id="features">
+    <div class="section-head"><div class="eyebrow">The experience</div><h2>A little puzzle. A whole universe.</h2><p>StarPath brings together level progression, daily challenges and a focused visual experience.</p></div>
+    <div class="grid">
+      <article class="tile"><div class="icon">🧩</div><h3>200 puzzle levels</h3><p>A progression of 200 levels organized across 20 worlds.</p></article>
+      <article class="tile"><div class="icon">🌌</div><h3>20 worlds</h3><p>Explore the game's world-based level structure.</p></article>
+      <article class="tile"><div class="icon">📅</div><h3>Daily puzzles</h3><p>A daily puzzle mode, with a one-year puzzle set covered by custom tests.</p></article>
+      <article class="tile"><div class="icon">⏱️</div><h3>Timed levels</h3><p>Additional challenge through time-limited levels.</p></article>
+      <article class="tile"><div class="icon">🏆</div><h3>Trophy system</h3><p>Progression supported by in-game trophies.</p></article>
+      <article class="tile"><div class="icon">🌗</div><h3>Your preferred look</h3><p>Turkish and English language support, plus light and dark themes.</p></article>
+    </div>
+  </section>
+  <section id="technology">
+    <div class="section-head"><div class="eyebrow">Under the hood</div><h2>Web technologies. Android delivery.</h2><p>The game logic and rendering use web technologies, then ship to Android through Capacitor.</p></div>
+    <div class="wide">
+      <h3>Technology stack</h3>
+      <p>Each tool has a defined role in development, rendering, packaging, testing or publishing.</p>
+      <div class="tech">
+        <span class="chip">JavaScript · ES Modules</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Canvas 2D</span><span class="chip">SVG</span><span class="chip">Vite</span><span class="chip">Capacitor 8</span><span class="chip">Android Studio</span><span class="chip">Gradle</span><span class="chip">Node.js</span><span class="chip">Google AdMob</span><span class="chip">Google UMP</span><span class="chip">Playwright</span><span class="chip">Google Play Console</span>
+      </div>
+    </div>
+  </section>
+  <section id="engineering">
+    <div class="section-head"><div class="eyebrow">Engineering approach</div><h2>Built to be checked, not just played.</h2><p>Automation supports level correctness, interaction reliability and performance validation.</p></div>
+    <div class="split">
+      <article class="wide"><h3>Procedural content pipeline</h3><p>Node.js scripts generate arrows from shapes and run solvability checks on generated levels. SVG graphics for 200 objects are generated programmatically.</p><div class="steps"><div class="step"><span class="num">01</span><div><strong>Generate</strong><span>Produce arrows from level shapes with Node.js scripts.</span></div></div><div class="step"><span class="num">02</span><div><strong>Validate</strong><span>Run solvability checks on generated puzzle levels.</span></div></div><div class="step"><span class="num">03</span><div><strong>Test</strong><span>Use custom unit tests to check the 200 levels and a one-year daily puzzle set.</span></div></div></div></article>
+      <article class="wide"><h3>Testing layers</h3><p>Different test types target different risks in the game.</p><div class="steps"><div class="step"><span class="num">A</span><div><strong>Custom unit tests</strong><span>Level data and daily puzzle validation.</span></div></div><div class="step"><span class="num">B</span><div><strong>Playwright E2E</strong><span>End-to-end application flow checks.</span></div></div><div class="step"><span class="num">C</span><div><strong>Performance simulation</strong><span>Tests that simulate lower-end phone hardware.</span></div></div></div></article>
+    </div>
+    <div class="wide" style="margin-top:14px"><h3>Selected technical challenges</h3><p>Zoom stuttering on lower-end phones · incorrect arrow selection during rapid taps · generated-level solvability · portrait tablet layout · device-language selection.</p></div>
+  </section>
+  <section class="cta">
+    <div class="eyebrow">Ready to explore?</div><h2>Play StarPath on Google Play.</h2><p>This repository is a public portfolio case study. The game's source code and private configuration are not included.</p><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.cfu.starpath" target="_blank" rel="noreferrer">Open Google Play ↗</a>
+  </section>
+</main>
+<footer class="wrap footer"><span>© StarPath · Project portfolio</span><span><a href="https://github.com/Muazzezdgr">GitHub</a> · <a href="https://play.google.com/store/apps/details?id=com.cfu.starpath">Google Play</a></span></footer>
+</body>
+</html>
